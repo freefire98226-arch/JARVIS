@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS OS",
+  "description": "A futuristic, voice-controlled AI assistant interface powered by Gemini.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
